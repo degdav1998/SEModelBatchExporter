@@ -27,7 +27,7 @@ dotnet run -- `
 #### Option B: Running the .exe Directly
 ```powershell
 & "<path_to_exe>\SEModelBatchExporter.exe" `
-  <path_to_greyhound_exports>\xmodels\viewhands_marine_sniper" `
+  "<path_to_greyhound_exports>\xmodels\viewhands_marine_sniper" `
   "<path_to_greyhound_exports>\xmodels\viewmodel_wa2000" `
   "<path_to_greyhound_exports>\xanims"
 ```
